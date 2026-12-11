@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-My work lives at the intersection of technology, design, systems thinking, and human experience. 
+My work lives at the intersection of design, technology, systems thinking, and public service. 
 
 Professionally, I lead enterprise digital products in local government, working to make complex systems and services more accessible, equitable, sustainable, and useful. Independently, I build projects and tools that keep me feeling curious and creative. Some are useful and some are most definitely not. 
 
