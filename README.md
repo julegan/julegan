@@ -1,5 +1,4 @@
-## Julie Owens (Hernandez) 
-### Product leader • Designer • Creative technologist 
+## Product leader • Designer • Creative technologist 
 
 <!--
 **julegan/julegan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
