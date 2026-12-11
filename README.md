@@ -22,7 +22,7 @@ Professionally, I lead enterprise digital products in local government, working 
 Recent work: 
 - 🎸 [SHOWS](https://julieowens.me/projects/shows/) — A calendar of Portland underground music, art, and culture.
 - 🧶 [TUBES](https://julieowens.me/projects/tubes/) – A tool for creating knitting patterns in the round.
-- 🤵🏻 [DRAPER](https://julieowens.me/projects/draping-mirror/) – A tool to explore personal color analysis.
+- 🤵🏻 [DRAPER](https://julieowens.me/projects/draping-mirror/) – A tool to explore personal color season analysis.
 - 🎨 [COLOR LAB](https://julieowens.me/projects/color-lab/) – A tool to explore accessible text-colors for the web with a three-dimensional picker.
 - 😵‍💫 [POSSIBLE REALITIES](https://julieowens.me/projects/possible-realities/) – Explorations which break or tickle my brain.
 - 🖼️ [SVG HOPPER](https://julieowens.me/projects/svg-hopper/)– A tool to make SVG images for the web with translatable copy.
